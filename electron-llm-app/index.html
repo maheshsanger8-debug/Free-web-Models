@@ -1,0 +1,34 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Free LLM Electron App</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="container">
+    <h1>Free LLM Chat</h1>
+
+    <div class="settings">
+      <label for="modelSelect">Select Model:</label>
+      <select id="modelSelect">
+        <option value="deepseek-coder">Deepseek Coder</option>
+        <option value="qwen-max">Qwen Max</option>
+        <option value="gpt-4o-mini">ChatGPT (GPT-4o Mini)</option>
+      </select>
+      <button id="setKeyBtn">Set API Key</button>
+    </div>
+
+    <div class="chat">
+      <ul id="messages" class="messages"></ul>
+      <div class="input-wrapper">
+        <textarea id="msgInput" placeholder="Type a message..." rows="2"></textarea>
+        <button id="sendBtn">Send</button>
+      </div>
+    </div>
+  </div>
+
+  <script src="renderer.js"></script>
+</body>
+</html>

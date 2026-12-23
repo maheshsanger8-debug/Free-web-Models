@@ -1,0 +1,22 @@
+{
+  "name": "electron-llm-app",
+  "version": "1.0.0",
+  "description": "Electron app for local LLM chat (offline, no API key)",
+  "main": "main.js",
+  "scripts": {
+    "start": "electron ."
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/your-username/electron-llm-app.git"
+  },
+  "keywords": ["electron", "llm", "offline", "deepseek", "qwen", "chatgpt"],
+  "author": "",
+  "license": "MIT",
+  "dependencies": {
+    "@xenova/transformers": "^2.15.0",
+    "idb": "^7.1.1",
+    "electron": "^30.0.0"
+  },
+  "devDependencies": {}
+}
